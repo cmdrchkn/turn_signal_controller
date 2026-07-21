@@ -206,6 +206,8 @@ def check_cruise(cruise_state, check_longpress=False):
     CRUISE_SWITCH_LAST_STATE = CRUISE_SWITCH_STATE
     adc_value = cruise_state.value
 
+    # print("adc_value: {}".format(adc_value))
+
     if check_longpress:
         if adc_value > CRUISE_SET_MINUS_THRESHOLD:
             CRUISE_SWITCH_STATE = 'SET'
